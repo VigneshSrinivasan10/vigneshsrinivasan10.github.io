@@ -19,7 +19,7 @@ I received my PhD in machine learning under the supervision of Prof. Dr. Klaus-R
 
 <p class="links">
   <a href="mailto:vignesh.mssrinivasan@gmail.com">Email</a> /
-  <a href="/data/Vignesh_Srinivasan.pdf">CV</a> /
+  <a href="/data/Vignesh_Srinivasan_Robotics_CV.pdf">CV</a> /
   <a href="https://scholar.google.com/citations?user=2EwscoEAAAAJ&hl=de&oi=ao">Scholar</a> /
   <a href="https://github.com/VigneshSrinivasan10">Github</a>
 </p>
